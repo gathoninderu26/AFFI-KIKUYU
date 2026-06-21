@@ -1,5 +1,6 @@
 <script setup>
 import AppNavbar from './components/AppNavbar.vue'
+import { Analytics } from '@vercel/analytics/vue'
 </script>
 
 <template>
@@ -12,6 +13,8 @@ import AppNavbar from './components/AppNavbar.vue'
         <component :is="Component" />
       </transition>
     </router-view>
+    
+    <Analytics />
   </div>
 </template>
 
